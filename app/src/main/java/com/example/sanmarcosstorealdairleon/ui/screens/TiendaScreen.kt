@@ -36,8 +36,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.example.sanmarcosstore.model.productosDePrueba
-import com.example.sanmarcosstore.ui.components.ProductoItem
+import com.example.sanmarcosstorealdairleon.model.productosDePrueba
+import com.example.sanmarcosstorealdairleon.ui.components.ProductoItem
 
 @Composable
 fun TiendaScreen() {

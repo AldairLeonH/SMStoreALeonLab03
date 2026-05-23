@@ -17,7 +17,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.example.sanmarcosstore.model.Producto
+import com.example.sanmarcosstorealdairleon.model.Producto
 
 @Composable
 fun ProductoItem(producto: Producto) {
