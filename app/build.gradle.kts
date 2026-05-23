@@ -43,6 +43,7 @@ dependencies {
     implementation(platform("androidx.compose:compose-bom:..."))
     implementation("androidx.compose.material3:material3")
     implementation("androidx.activity:activity-compose:...")
+    implementation("androidx.compose.ui:ui-text-google-fonts:1.6.0")
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
@@ -58,4 +59,15 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    // Activity Compose (versión estable usada en clase)
+    implementation("androidx.activity:activity-compose:1.10.0")
+
+    // Tipografía descargable de Google Fonts (la usa el Theme Builder)
+    implementation("androidx.compose.ui:ui-text-google-fonts:1.7.8")
+
+    // Iconos extendidos de Material (Search, Favorite, ShoppingCart, Person, etc.)
+    implementation("androidx.compose.material:material-icons-extended:1.7.8")
+
+    // Navegación entre pantallas
+    implementation("androidx.navigation:navigation-compose:2.8.0")
 }
